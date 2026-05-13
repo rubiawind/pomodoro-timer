@@ -1,0 +1,2 @@
+# 番茄钟 - 使用标准库 tkinter，无外部依赖
+# 如需打包：pip install pyinstaller
